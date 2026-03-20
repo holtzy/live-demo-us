@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #0a0a0f;
+  --bg-card: rgba(255, 255, 255, 0.03);
+  --text: #8b8b9e;
+  --text-bright: #e4e4ed;
+  --accent: #6366f1;
+  --accent-glow: rgba(99, 102, 241, 0.4);
+  --accent-secondary: #a78bfa;
+  --gradient-start: #6366f1;
+  --gradient-end: #a78bfa;
+
+  --sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --heading: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+
+  font-family: var(--sans);
+  color-scheme: dark;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  position: relative;
+}
